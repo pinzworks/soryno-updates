@@ -2,102 +2,102 @@
   "schema": 2,
   "eq": {
     "pro": {
-      "version": "1.0.4",
+      "version": "1.0.5",
       "url": "https://pinzu.tech/pinzuaudio/update/",
-      "notes": "Larger text and numbers in the graphs and meters, and meter readouts that change slowly enough to read (a new high is shown at once and held for 1 s). A/B: the other slot now starts from the settings the plug-in was opened with. The window now opens at a size that fits laptop screens and remembers the size you choose. The sound is bit-identical to 1.0.3.\n\nHow to get it: bought on pinzu.tech, enter the email address you bought with at pinzu.tech/pinzuaudio/update/ and download the current version at any time. Bought on BOOTH, use your BOOTH purchase history.\n入手：公式サイトで購入 → pinzu.tech/pinzuaudio/update/ で購入時のメールアドレスを入れると、いつでも最新版を落とせます ／ BOOTH で購入 → BOOTH の購入履歴"
+      "notes": "A \"HOW TO\" button in the top bar opens a one-screen how-to page for this plug-in (pinzu.tech/pinzuaudio/howto/eq/). Fixed: the preset you had selected could revert on its own every time playback started or stopped, because the host was writing the preset number back. As a trade-off, the plug-in no longer lists its presets in the host's own preset menu; choose them as before from the box in the top bar and the \"<\" / \">\" buttons. The audio path is unchanged from v1.0.4.\n\nHow to get it: bought on pinzu.tech, enter the email address you bought with at pinzu.tech/pinzuaudio/update/ and download the current version at any time. Bought on BOOTH, use your BOOTH purchase history.\n入手：公式サイトで購入 → pinzu.tech/pinzuaudio/update/ で購入時のメールアドレスを入れると、いつでも最新版を落とせます ／ BOOTH で購入 → BOOTH の購入履歴"
     },
     "free": {
-      "version": "1.0.4",
+      "version": "1.0.5",
       "url": "https://pinzu.tech/pinzuaudio/products/eq/#get-free",
-      "notes": "Larger text and numbers in the graphs and meters, and meter readouts that change slowly enough to read (a new high is shown at once and held for 1 s). A/B: the other slot now starts from the settings the plug-in was opened with. The window now opens at a size that fits laptop screens and remembers the size you choose. The sound is bit-identical to 1.0.3."
+      "notes": "A \"?\" button in the top bar opens a one-screen how-to page for this plug-in (pinzu.tech/pinzuaudio/howto/eq/). Fixed: the preset you had selected could revert on its own every time playback started or stopped, because the host was writing the preset number back. As a trade-off, the plug-in no longer lists its presets in the host's own preset menu; choose them as before from the box in the top bar and the \"<\" / \">\" buttons. The audio path is unchanged from v1.0.4."
     }
   },
   "comp": {
     "pro": {
-      "version": "1.0.4",
+      "version": "1.0.5",
       "url": "https://pinzu.tech/pinzuaudio/update/",
-      "notes": "Larger text and numbers in the graphs and meters, and meter readouts that change slowly enough to read (a new high is shown at once and held for 1 s). A/B: the other slot now starts from the settings the plug-in was opened with. The window now opens at a size that fits laptop screens and remembers the size you choose. The GR readout holds the deepest value for 1 s. The sound is bit-identical to 1.0.3.\n\nHow to get it: bought on pinzu.tech, enter the email address you bought with at pinzu.tech/pinzuaudio/update/ and download the current version at any time. Bought on BOOTH, use your BOOTH purchase history.\n入手：公式サイトで購入 → pinzu.tech/pinzuaudio/update/ で購入時のメールアドレスを入れると、いつでも最新版を落とせます ／ BOOTH で購入 → BOOTH の購入履歴"
+      "notes": "A \"HOW TO\" button in the top bar opens a one-screen how-to page for this plug-in (pinzu.tech/pinzuaudio/howto/comp/). Fixed: the preset you had selected could revert on its own every time playback started or stopped, because the host was writing the preset number back. As a trade-off, the plug-in no longer lists its presets in the host's own preset menu; choose them as before from the box in the top bar and the \"<\" / \">\" buttons. The audio path is unchanged from v1.0.4.\n\nHow to get it: bought on pinzu.tech, enter the email address you bought with at pinzu.tech/pinzuaudio/update/ and download the current version at any time. Bought on BOOTH, use your BOOTH purchase history.\n入手：公式サイトで購入 → pinzu.tech/pinzuaudio/update/ で購入時のメールアドレスを入れると、いつでも最新版を落とせます ／ BOOTH で購入 → BOOTH の購入履歴"
     },
     "free": {
-      "version": "1.0.4",
+      "version": "1.0.5",
       "url": "https://pinzu.tech/pinzuaudio/products/comp/#get-free",
-      "notes": "Larger text and numbers in the graphs and meters, and meter readouts that change slowly enough to read (a new high is shown at once and held for 1 s). A/B: the other slot now starts from the settings the plug-in was opened with. The window now opens at a size that fits laptop screens and remembers the size you choose. The GR readout holds the deepest value for 1 s. The sound is bit-identical to 1.0.3."
+      "notes": "A \"HOW TO\" button in the top bar opens a one-screen how-to page for this plug-in (pinzu.tech/pinzuaudio/howto/comp/). Fixed: the preset you had selected could revert on its own every time playback started or stopped, because the host was writing the preset number back. As a trade-off, the plug-in no longer lists its presets in the host's own preset menu; choose them as before from the box in the top bar and the \"<\" / \">\" buttons. The Pro-only drop-downs used to be greyed out but empty; they now show the value the free edition actually uses (Peak, Internal, Stereo and so on). Pro-only knobs, choices and labels are now greyed out as intended. The audio path is unchanged from v1.0.4."
     }
   },
   "limit": {
     "pro": {
-      "version": "1.0.4",
+      "version": "1.0.5",
       "url": "https://pinzu.tech/pinzuaudio/update/",
-      "notes": "Larger text and numbers in the graphs and meters, and meter readouts that change slowly enough to read (a new high is shown at once and held for 1 s). A/B: the other slot now starts from the settings the plug-in was opened with. The window now opens at a size that fits laptop screens and remembers the size you choose. The GR readout holds the deepest value for 1 s, and the loudness numbers update more slowly. The sound is bit-identical to 1.0.3.\n\nHow to get it: bought on pinzu.tech, enter the email address you bought with at pinzu.tech/pinzuaudio/update/ and download the current version at any time. Bought on BOOTH, use your BOOTH purchase history.\n入手：公式サイトで購入 → pinzu.tech/pinzuaudio/update/ で購入時のメールアドレスを入れると、いつでも最新版を落とせます ／ BOOTH で購入 → BOOTH の購入履歴"
+      "notes": "A \"HOW TO\" button in the top bar opens a one-screen how-to page for this plug-in (pinzu.tech/pinzuaudio/howto/limit/). Fixed: the preset you had selected could revert on its own every time playback started or stopped, because the host was writing the preset number back. As a trade-off, the plug-in no longer lists its presets in the host's own preset menu; choose them as before from the box in the top bar and the \"<\" / \">\" buttons. The audio path is unchanged from v1.0.4.\n\nHow to get it: bought on pinzu.tech, enter the email address you bought with at pinzu.tech/pinzuaudio/update/ and download the current version at any time. Bought on BOOTH, use your BOOTH purchase history.\n入手：公式サイトで購入 → pinzu.tech/pinzuaudio/update/ で購入時のメールアドレスを入れると、いつでも最新版を落とせます ／ BOOTH で購入 → BOOTH の購入履歴"
     },
     "free": {
-      "version": "1.0.4",
+      "version": "1.0.5",
       "url": "https://pinzu.tech/pinzuaudio/products/limit/#get-free",
-      "notes": "Larger text and numbers in the graphs and meters, and meter readouts that change slowly enough to read (a new high is shown at once and held for 1 s). A/B: the other slot now starts from the settings the plug-in was opened with. The window now opens at a size that fits laptop screens and remembers the size you choose. The GR readout holds the deepest value for 1 s, and the loudness numbers update more slowly. The sound is bit-identical to 1.0.3."
+      "notes": "A \"HOW TO\" button in the top bar opens a one-screen how-to page for this plug-in (pinzu.tech/pinzuaudio/howto/limit/). Fixed: the preset you had selected could revert on its own every time playback started or stopped, because the host was writing the preset number back. As a trade-off, the plug-in no longer lists its presets in the host's own preset menu; choose them as before from the box in the top bar and the \"<\" / \">\" buttons. The Pro-only drop-downs used to be greyed out but empty; they now show the value the free edition actually uses (Off, Transparent and so on). Pro-only knobs, choices and labels are now greyed out as intended. The audio path is unchanged from v1.0.4."
     }
   },
   "deess": {
     "pro": {
-      "version": "1.0.4",
+      "version": "1.0.5",
       "url": "https://pinzu.tech/pinzuaudio/update/",
-      "notes": "Larger text and numbers in the graphs and meters, and meter readouts that change slowly enough to read (a new high is shown at once and held for 1 s). A/B: the other slot now starts from the settings the plug-in was opened with. The window now opens at a size that fits laptop screens and remembers the size you choose. The GR readout holds the deepest value for 1 s and matches the REDUCTION number. The sound is bit-identical to 1.0.3.\n\nHow to get it: bought on pinzu.tech, enter the email address you bought with at pinzu.tech/pinzuaudio/update/ and download the current version at any time. Bought on BOOTH, use your BOOTH purchase history.\n入手：公式サイトで購入 → pinzu.tech/pinzuaudio/update/ で購入時のメールアドレスを入れると、いつでも最新版を落とせます ／ BOOTH で購入 → BOOTH の購入履歴"
+      "notes": "A \"HOW TO\" button in the top bar opens a one-screen how-to page for this plug-in (pinzu.tech/pinzuaudio/howto/deess/). Fixed: the preset you had selected could revert on its own every time playback started or stopped, because the host was writing the preset number back. As a trade-off, the plug-in no longer lists its presets in the host's own preset menu; choose them as before from the box in the top bar and the \"<\" / \">\" buttons. The audio path is unchanged from v1.0.4.\n\nHow to get it: bought on pinzu.tech, enter the email address you bought with at pinzu.tech/pinzuaudio/update/ and download the current version at any time. Bought on BOOTH, use your BOOTH purchase history.\n入手：公式サイトで購入 → pinzu.tech/pinzuaudio/update/ で購入時のメールアドレスを入れると、いつでも最新版を落とせます ／ BOOTH で購入 → BOOTH の購入履歴"
     },
     "free": {
-      "version": "1.0.4",
+      "version": "1.0.5",
       "url": "https://pinzu.tech/pinzuaudio/products/deess/#get-free",
-      "notes": "Larger text and numbers in the graphs and meters, and meter readouts that change slowly enough to read (a new high is shown at once and held for 1 s). A/B: the other slot now starts from the settings the plug-in was opened with. The window now opens at a size that fits laptop screens and remembers the size you choose. The GR readout holds the deepest value for 1 s and matches the REDUCTION number. The sound is bit-identical to 1.0.3."
+      "notes": "A \"HOW TO\" button in the top bar opens a one-screen how-to page for this plug-in (pinzu.tech/pinzuaudio/howto/deess/). Fixed: the preset you had selected could revert on its own every time playback started or stopped, because the host was writing the preset number back. As a trade-off, the plug-in no longer lists its presets in the host's own preset menu; choose them as before from the box in the top bar and the \"<\" / \">\" buttons. Pro-only knobs are now greyed out as intended. The audio path is unchanged from v1.0.4."
     }
   },
   "tape": {
     "free": {
-      "version": "1.0.1",
+      "version": "1.0.2",
       "url": "https://pinzu.tech/pinzuaudio/products/tape/#get-free",
-      "notes": "Larger text and numbers in the graphs and meters, and meter readouts that change slowly enough to read (a new high is shown at once and held for 1 s). A/B: the other slot now starts from the settings the plug-in was opened with. The window now opens at a size that fits laptop screens and remembers the size you choose. The sound is bit-identical to 1.0.0."
+      "notes": "A \"HOW TO\" button in the top bar opens a one-screen how-to page for this plug-in (pinzu.tech/pinzuaudio/howto/tape/). Fixed: the preset you had selected could revert on its own every time playback started or stopped, because the host was writing the preset number back. As a trade-off, the plug-in no longer lists its presets in the host's own preset menu; choose them as before from the box in the top bar and the \"<\" / \">\" buttons. Pro-only knobs, choices and labels are now greyed out as intended. The audio path is unchanged from v1.0.1."
     },
     "pro": {
-      "version": "1.0.1",
+      "version": "1.0.2",
       "url": "https://pinzu.tech/pinzuaudio/update/",
-      "notes": "Larger text and numbers in the graphs and meters, and meter readouts that change slowly enough to read (a new high is shown at once and held for 1 s). A/B: the other slot now starts from the settings the plug-in was opened with. The window now opens at a size that fits laptop screens and remembers the size you choose. The sound is bit-identical to 1.0.0.\n\nHow to get it: bought on pinzu.tech, enter the email address you bought with at pinzu.tech/pinzuaudio/update/ and download the current version at any time. Bought on BOOTH, use your BOOTH purchase history.\n入手：公式サイトで購入 → pinzu.tech/pinzuaudio/update/ で購入時のメールアドレスを入れると、いつでも最新版を落とせます ／ BOOTH で購入 → BOOTH の購入履歴"
+      "notes": "A \"HOW TO\" button in the top bar opens a one-screen how-to page for this plug-in (pinzu.tech/pinzuaudio/howto/tape/). Fixed: the preset you had selected could revert on its own every time playback started or stopped, because the host was writing the preset number back. As a trade-off, the plug-in no longer lists its presets in the host's own preset menu; choose them as before from the box in the top bar and the \"<\" / \">\" buttons. The audio path is unchanged from v1.0.1.\n\nHow to get it: bought on pinzu.tech, enter the email address you bought with at pinzu.tech/pinzuaudio/update/ and download the current version at any time. Bought on BOOTH, use your BOOTH purchase history.\n入手：公式サイトで購入 → pinzu.tech/pinzuaudio/update/ で購入時のメールアドレスを入れると、いつでも最新版を落とせます ／ BOOTH で購入 → BOOTH の購入履歴"
     }
   },
   "clip": {
     "free": {
-      "version": "1.0.1",
+      "version": "1.0.2",
       "url": "https://pinzu.tech/pinzuaudio/products/clip/#get-free",
-      "notes": "Larger text and numbers in the graphs and meters, and meter readouts that change slowly enough to read (a new high is shown at once and held for 1 s). A/B: the other slot now starts from the settings the plug-in was opened with. The window now opens at a size that fits laptop screens and remembers the size you choose. The sound is bit-identical to 1.0.0."
+      "notes": "A \"?\" button in the top bar opens a one-screen how-to page for this plug-in (pinzu.tech/pinzuaudio/howto/clip/). Fixed: the preset you had selected could revert on its own every time playback started or stopped, because the host was writing the preset number back. As a trade-off, the plug-in no longer lists its presets in the host's own preset menu; choose them as before from the box in the top bar and the \"<\" / \">\" buttons. The audio path is unchanged from v1.0.1."
     }
   },
   "meter": {
     "free": {
-      "version": "1.0.0",
+      "version": "1.0.1",
       "url": "https://pinzu.tech/pinzuaudio/products/meter/#get-free",
-      "notes": "First release. A loudness meter (ITU-R BS.1770-4 / EBU R128) that shows integrated, short-term and momentary loudness, LRA, true peak, sample peak, correlation and balance on one screen, with a target line and the parts above it painted amber. It never changes the sound."
+      "notes": "A \"?\" button in the top bar opens a one-screen how-to page for this plug-in (pinzu.tech/pinzuaudio/howto/meter/). Fixed: the preset you had selected could revert on its own every time playback started or stopped, because the host was writing the preset number back. As a trade-off, the plug-in no longer lists its presets in the host's own preset menu; choose them as before from the box in the top bar and the \"<\" / \">\" buttons. The audio path is unchanged from v1.0.0."
     }
   },
   "verb": {
     "free": {
-      "version": "1.0.0",
+      "version": "1.0.1",
       "url": "https://pinzu.tech/pinzuaudio/products/verb/#get-free",
-      "notes": "First release. A reverb that paints amber where the tail of one note is still ringing under the next note, so you can see when it turns the mix muddy. Room, Hall and Plate, with low and high damping, plus views of the reverb's shape and tone."
+      "notes": "A \"?\" button in the top bar opens a one-screen how-to page for this plug-in (pinzu.tech/pinzuaudio/howto/verb/). Fixed: the preset you had selected could revert on its own every time playback started or stopped, because the host was writing the preset number back. As a trade-off, the plug-in no longer lists its presets in the host's own preset menu; choose them as before from the box in the top bar and the \"<\" / \">\" buttons. The audio path is unchanged from v1.0.0."
     }
   },
   "echo": {
     "free": {
-      "version": "1.0.0",
+      "version": "1.0.2",
       "url": "https://pinzu.tech/pinzuaudio/products/echo/#get-free",
-      "notes": "First release. A tempo-synced delay that draws every repeat on the beat grid and paints amber the repeats that land on the next note, so you can see which echoes muddy the mix. Ping-pong from left or right."
+      "notes": "A \"?\" button in the top bar opens a one-screen how-to page for this plug-in (pinzu.tech/pinzuaudio/howto/echo/). Fixed: the preset you had selected could revert on its own every time playback started or stopped, because the host was writing the preset number back. As a trade-off, the plug-in no longer lists its presets in the host's own preset menu; choose them as before from the box in the top bar and the \"<\" / \">\" buttons. Note: v1.0.1 was never released, so v1.0.0 is followed by this v1.0.2. The audio path is unchanged from v1.0.0."
     }
   },
   "synth": {
     "free": {
-      "version": "1.0.0",
+      "version": "1.0.1",
       "url": "https://pinzu.tech/pinzuaudio/products/synth/#get-free",
-      "notes": "First release. SORYNO SYNTH is a synthesizer: two oscillators with sub and noise, four filter types, two ADSR envelopes, a pitch envelope, an LFO, 8-voice polyphony and 18 presets. A dot moves along the filter curve at the current cutoff, and a second dot travels along the ADSR line for the note that is sounding.\n\nHow to get it: the product page serves the download directly, or use your BOOTH purchase history.\n入手：製品ページからそのまま／BOOTH の購入履歴から"
+      "notes": "A \"HOW TO\" button in the top bar opens a one-screen how-to page for this plug-in (pinzu.tech/pinzuaudio/howto/synth/). Fixed: the preset you had selected could revert on its own every time playback started or stopped, because the host was writing the preset number back. As a trade-off, the plug-in no longer lists its presets in the host's own preset menu; choose them as before from the box in the top bar and the \"<\" / \">\" buttons. Pro-only knobs, choices and labels are now greyed out as intended. The version shown in the file properties said 0.1.0; fixed. The audio path is unchanged from v1.0.0."
     },
     "pro": {
-      "version": "1.0.0",
+      "version": "1.0.1",
       "url": "https://pinzu.tech/pinzuaudio/update/",
-      "notes": "First release of the Pro edition. It adds 16-voice polyphony, unison of 1 to 8 voices with detune and width, chorus, delay and reverb, the EASY SPACE knob, an arpeggiator that locks to the host tempo, and 140 presets. User presets made in the free edition are carried over.\n\nHow to get it: bought on pinzu.tech, enter the email address you bought with at pinzu.tech/pinzuaudio/update/ and download the current version at any time. Bought on BOOTH, use your BOOTH purchase history.\n入手：公式サイトで購入 → pinzu.tech/pinzuaudio/update/ で購入時のメールアドレスを入れると、いつでも最新版を落とせます ／ BOOTH で購入 → BOOTH の購入履歴"
+      "notes": "A \"HOW TO\" button in the top bar opens a one-screen how-to page for this plug-in (pinzu.tech/pinzuaudio/howto/synth/). Fixed: the preset you had selected could revert on its own every time playback started or stopped, because the host was writing the preset number back. As a trade-off, the plug-in no longer lists its presets in the host's own preset menu; choose them as before from the box in the top bar and the \"<\" / \">\" buttons. The version shown in the file properties said 0.1.0; fixed. The audio path is unchanged from v1.0.0.\n\nHow to get it: bought on pinzu.tech, enter the email address you bought with at pinzu.tech/pinzuaudio/update/ and download the current version at any time. Bought on BOOTH, use your BOOTH purchase history.\n入手：公式サイトで購入 → pinzu.tech/pinzuaudio/update/ で購入時のメールアドレスを入れると、いつでも最新版を落とせます ／ BOOTH で購入 → BOOTH の購入履歴"
     }
   }
 }
